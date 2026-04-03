@@ -54,7 +54,7 @@ const Navbar = () => {
     >
       <div className="max-w-7xl mx-auto glass-card rounded-full px-6 py-3 flex justify-between items-center shadow-sm">
         <div className="font-display font-extrabold text-2xl tracking-tight">
-          RRGI <span className="text-blue-600 font-black">Innovathon</span> <span className="text-sm font-medium text-gray-500">2026</span>
+          <span className="text-red-600 text-base md:text-xl font-semibold" style={{ fontFamily: "'Inter', sans-serif" }}>RRGI</span> <span className="text-blue-500 text-2xl md:text-3xl font-black" style={{ fontFamily: "'Exo 2', sans-serif" }}>Innovathon</span> <span className="text-sm font-medium text-gray-500">2026</span>
         </div>
         <div className="hidden md:flex gap-8 text-sm font-medium text-gray-600">
           <a href="#about" className="hover:text-blue-500 transition-colors">About</a>
@@ -200,13 +200,15 @@ const HeroSection = () => {
               <span className="w-2 h-2 rounded-full bg-yellow-400"></span>
               <span className="w-2 h-2 rounded-full bg-green-400"></span>
               <span className="w-2 h-2 rounded-full bg-pink-400"></span>
-              <span className="ml-2">RRIMT ORGANIZES</span>
+              <span className="ml-2">RRGI ORGANIZES</span>
             </div>
           </RevealText>
 
           <RevealText delay={0.1}>
-            <h1 className="text-7xl md:text-[10rem] lg:text-[12rem] font-black italic leading-[0.85] tracking-tighter mb-6 drop-shadow-xl text-gray-900 whitespace-nowrap" style={{ fontFamily: "'Exo 2', sans-serif" }}>
-              <span className="text-black">INNOVA</span><span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-blue-400">THON</span>
+            <h1 className="text-center font-black italic leading-[0.85] tracking-tighter mb-6 drop-shadow-xl whitespace-nowrap">
+              <span className="text-red-500 text-4xl md:text-6xl font-semibold" style={{ fontFamily: "'Poppins', sans-serif" }}>RRGI</span>
+              <br />
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 via-cyan-400 to-blue-500 text-7xl md:text-[10rem] lg:text-[12rem] font-black" style={{ fontFamily: "'Exo 2', sans-serif" }}>INNOVATHON</span>
             </h1>
             <div className="flex items-center justify-center mb-6 drop-shadow-sm overflow-hidden py-4">
               <span className="text-4xl md:text-5xl lg:text-[4rem] font-black text-[#E88E73] transform scale-x-[2] inline-block tracking-tight" style={{ fontFamily: "'Orbitron', sans-serif" }}>
@@ -218,17 +220,17 @@ const HeroSection = () => {
           <RevealText delay={0.2}>
             <p className="max-w-2xl mx-auto text-base md:text-lg text-gray-500 font-medium mb-8 leading-relaxed">
               Lucknow's Biggest Student Hackathon is Here! The ultimate Pan-Lucknow Inter-College Hackathon.
-              <br /><span className="text-blue-500 font-bold">36 hours of building, breaking, and creating the future.</span>
+              <br /><span className="text-blue-500 font-bold">Hours of building, breaking, and creating the future.</span>
             </p>
           </RevealText>
 
           <RevealText delay={0.3}>
             <div className="flex flex-wrap justify-center gap-3 md:gap-4 mb-16">
               <div className="flex items-center gap-2 bg-blue-50 text-blue-600 px-4 py-2 rounded-full font-semibold text-xs border border-blue-100 shadow-sm">
-                <Calendar size={14} /> Date Coming Soon
+                <Calendar size={14} /> 16,17,18 April
               </div>
               <div className="flex items-center gap-2 bg-yellow-50 text-orange-600 px-4 py-2 rounded-full font-semibold text-xs border border-orange-100 shadow-sm">
-                <MapPin size={14} /> RRGI, Lucknow
+                <MapPin size={14} /> <span className="text-red-600 font-bold">RRGI</span>, Lucknow
               </div>
               <div className="flex items-center gap-2 bg-green-50 text-green-600 px-4 py-2 rounded-full font-semibold text-xs border border-green-100 shadow-sm">
                 <Clock size={14} /> Rs. 100/- Registration
@@ -282,10 +284,10 @@ const HeroSection = () => {
 
 const AboutSection = () => {
   const stats = [
-    { value: '4', label: 'Tech Domains', bg: 'bg-blue-200', text: 'text-blue-600', glow: 'from-blue-500 to-blue-300' },
+    { value: '4', label: 'Tech Themes', bg: 'bg-blue-200', text: 'text-blue-600', glow: 'from-blue-500 to-blue-300' },
     { value: '1 to 4', label: 'Team Members', bg: 'bg-orange-200', text: 'text-orange-600', glow: 'from-orange-500 to-orange-300' },
     { value: '₹100', label: 'Reg. / Team', bg: 'bg-green-200', text: 'text-green-700', glow: 'from-green-500 to-green-300' },
-    { value: '₹32k+', label: 'Prize Pool', bg: 'bg-pink-200', text: 'text-pink-600', glow: 'from-pink-500 to-pink-300' }
+    { value: '₹50k+', label: 'Prize Pool', bg: 'bg-pink-200', text: 'text-pink-600', glow: 'from-pink-500 to-pink-300' }
   ];
 
   return (
@@ -299,13 +301,13 @@ const AboutSection = () => {
                 What's It?
               </div>
             </div>
-            <h2 className="text-4xl md:text-6xl font-black mb-6 tracking-tight text-slate-800">About <span className="text-blue-600">RRGI Innovathon</span></h2>
+            <h2 className="text-4xl md:text-6xl font-black mb-6 tracking-tight text-slate-800">About <span className="text-red-600 font-bold">RRGI</span> <span className="text-blue-500">Innovathon</span></h2>
           </RevealText>
           <RevealText delay={0.1}>
             <p className="max-w-4xl mx-auto text-lg text-gray-600 leading-relaxed font-medium">
-              The RR Group of Institutions, Lucknow proudly presents RRGI Innovathon 2026—the ultimate Pan-Lucknow Inter-College Hackathon designed for the visionaries of tomorrow. Whether you're an AI enthusiast, a web wizard, or a cybersecurity sentinel, this is your stage to build, compete, and innovate.
+              The RR Group of Institutions, Lucknow proudly presents <span className="text-red-600 font-bold">RRGI</span> <span className="text-blue-500 font-bold">Innovathon 2026</span>—the ultimate Pan-Lucknow Inter-College Hackathon designed for the visionaries of tomorrow. Whether you're an AI enthusiast, a web wizard, or a cybersecurity sentinel, this is your stage to build, compete, and innovate.
               <br /><br />
-              We are inviting the brightest student developers and problem-solvers to step up and build technology solutions for real-world challenges. Innovation isn't just about thinking—it's about doing. 🛠️
+              We are inviting the brightest student developers and problem-solvers to step up and build technology solutions for real-world challenges. Innovation isn't just about thinking—it's about doing.
             </p>
           </RevealText>
         </div>
@@ -391,7 +393,7 @@ const FeaturesSection = () => {
         <div className="text-center mb-16">
           <RevealText>
             <span className="inline-block py-1.5 px-6 rounded-full bg-gradient-to-r from-blue-100 to-indigo-100 border border-blue-200 text-xs font-bold tracking-widest text-blue-700 uppercase mb-4 shadow-md backdrop-blur-sm">
-              ✨ Event Highlights
+              Event Highlights
             </span>
           </RevealText>
         </div>
@@ -900,8 +902,8 @@ const FaqSection = () => {
     { q: "Who can participate and what are the team requirements?", a: "Any enrolled college student can participate. Teams must be between 1-4 members. The hackathon is Pan-Lucknow Inter-College, so cross-college teams are totally welcome!" },
     { q: "How much is the registration fee?", a: "The registration fee is Rs. 100/- per team." },
     { q: "Where is the event taking place?", a: "RRGI Innovathon 2026 will be held physically at R.R. Institute of Modern Technology, Lucknow." },
-    { q: "What should I bring to the event?", a: "Bring your laptop, chargers, any specific hardware you need for your project, a valid college ID, and lots of enthusiasm!" },
-    { q: "When will the date of the event be announced?", a: "The official dates will be announced shortly. Register now and stay tuned to our social media channels for the big reveal!" }
+    { q: "What should I bring to the event?", a: "Bring your laptop, chargers, water bottles any specific hardware you need for your project, a valid college ID, and lots of enthusiasm!" },
+    { q: "Will all student be certified?", a: "yes" }
   ];
 
   return (
@@ -1104,7 +1106,7 @@ const EventTimelineSection = () => {
       color: 'blue',
       events: [
         { time: '10:00 AM', title: 'Registration & Check-in', duration: '30 min', icon: <UserPlus size={22} />, desc: 'Teams arrive, complete on-site registration, collect ID badges, swag kits, and get settled at their designated workstations.', category: 'Registration' },
-        { time: '10:30 AM', title: 'Opening & Problem Distribution', duration: '45 min', icon: <Mic size={22} />, desc: 'Welcome address, rules briefing, sponsor highlights, and the official reveal of problem statements across all domains. Teams select their challenge!', category: 'Ceremony' },
+        { time: '10:30 AM', title: 'Inaugural Ceremony & PS ID Distribution', duration: '45 min', icon: <Mic size={22} />, desc: 'Welcome address, rules briefing, sponsor highlights, and the official reveal of problem statements across all domains. Teams select their challenge!', category: 'Ceremony' },
         { time: '11:15 AM', title: 'Brainstorming & PPT Preparation', duration: '2.25 hrs', icon: <Presentation size={22} />, desc: 'Teams dive deep into research, strategise their approach, and craft presentation decks. Mentors are available for guidance.', category: 'Hacking' },
         { time: '01:30 PM', title: 'Snacks & Networking Break', duration: '45 min', icon: <Utensils size={22} />, desc: 'Take a well-deserved break! Grab snacks and refreshments, network with fellow participants, and clear your mind.', category: 'Break' },
         { time: '02:15 PM', title: 'PPT Polishing and Submission', duration: '2.25 hrs', icon: <Award size={22} />, desc: 'Teams present their solution approach to the panel and face Q&A. Judges evaluate based on innovation, feasibility, and technical depth.', category: 'Evaluation' },
@@ -1359,7 +1361,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
           <div className="col-span-1 md:col-span-1">
             <div className="font-display font-bold text-2xl tracking-tight mb-4">
-              RRGI <span className="text-blue-500">Innovathon</span>
+              <span className="text-red-600 text-xl md:text-2xl font-semibold" style={{ fontFamily: "'Inter', sans-serif" }}>RRGI</span> <span className="text-blue-500 text-2xl md:text-2xl font-black" style={{ fontFamily: "'Exo 2', sans-serif" }}>Innovathon</span>
             </div>
             <p className="text-gray-500 text-sm font-medium mb-6">
               Lucknow's Biggest Student Hackathon. Where ideas turn into innovation and you prove your technical excellence.
@@ -1418,7 +1420,7 @@ const Footer = () => {
             <span className="w-2 h-2 rounded-full bg-yellow-400"></span>
             <span className="w-2 h-2 rounded-full bg-green-400"></span>
             <span className="w-2 h-2 rounded-full bg-pink-400"></span>
-            <span className="ml-2">RRGI Innovathon 2026 · T&P</span>
+            <span className="ml-2"><span className="text-red-600 font-bold">RRGI</span> <span className="text-blue-500 font-bold">Innovathon</span> <span className="text-gray-400 font-medium">2026</span></span> · T&P
           </div>
           <p className="mt-4 md:mt-0">© 2026 T&P RRIMT. All rights reserved.</p>
         </div>
@@ -1777,7 +1779,7 @@ function App() {
   }, []);
 
   return (
-    <div className="relative scroll-smooth">
+    <div className="relative scroll-smooth font-display text-slate-900 selection:bg-blue-300 selection:text-slate-900">
       <BackgroundGrid />
       <CursorSparkle />
       <Navbar />
